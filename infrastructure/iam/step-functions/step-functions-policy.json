@@ -1,0 +1,25 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": ["lambda:InvokeFunction"],
+      "Resource": [
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:validate-document:*",
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:extract-content:*",
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:translate-content:*",
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:GenerateDocument:*"
+      ]
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["lambda:InvokeFunction"],
+      "Resource": [
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:validate-document:*",
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:extract-content:*",
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:translate-content:*",
+        "arn:aws:lambda:us-east-1:<AWS_ACCOUNT_ID>:function:GenerateDocument:*"
+      ]
+    }
+  ]
+}

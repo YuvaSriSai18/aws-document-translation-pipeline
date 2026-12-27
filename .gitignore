@@ -15,7 +15,7 @@ credentials
 *.zip
 
 # Generated files
-output/
+# output/
 staging/
 *.log
 

@@ -1,0 +1,48 @@
+AWS IAM POLICY VALIDATION 
+Date: Sun 12/27/2026 11:20:25.55 
+ 
+{
+    "UserId": "<AWS_ACCOUNT_ID>",
+    "Account": "<AWS_ACCOUNT_ID>",
+    "Arn": "arn:aws:iam::<AWS_ACCOUNT_ID>:root"
+}
+Validating: Validate Document 
+{
+    "findings": []
+}
+ 
+Validating: Extract Content 
+{
+    "findings": []
+}
+ 
+Validating: Translate Content 
+{
+    "findings": []
+}
+ 
+Validating: Generate Document 
+{
+    "findings": []
+}
+ 
+Validating: Step Functions Permissions 
+{
+    "findings": []
+}
+ 
+Validating: EventBridge Permissions 
+{
+    "findings": []
+}
+ 
+Checking trust policy: Step Functions Trust 
+TRUST POLICY STRUCTURE VALID
+ 
+Checking trust policy: EventBridge Trust 
+TRUST POLICY STRUCTURE VALID
+ 
+ 
+VALIDATION SUMMARY 
+Passed: 8 
+Failed: 0 

@@ -1,0 +1,376 @@
+{
+  "version": "33.0.9",
+  "pages": [
+    {
+      "id": "U4NM-FwsOXbtlvFTGFxt",
+      "name": "Page-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-93",
+          "type": "node",
+          "parent": "1"
+        },
+        {
+          "id": "IpWDqIVt_ZsiYyFgbMX5-40",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93",
+          "label": "AWS Cloud"
+        },
+        {
+          "id": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-40",
+          "label": "N. Virginia"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-28",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-4",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-5",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-4"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-6",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-4",
+          "label": "Amazon S3"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-7",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-4",
+          "label": "Input bucket"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-8",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-10",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-8"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-11",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-8",
+          "label": "Amazon EventBridge"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-17",
+          "type": "edge",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "source": "xpbSBGYhS24YkEwWs-wX-5",
+          "target": "xpbSBGYhS24YkEwWs-wX-10"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-18",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "label": "Object Created"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-19",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-20",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-19"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-21",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-19",
+          "label": "Amazon S3"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-22",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-19",
+          "label": "Output bucket"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-24",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "IpWDqIVt_ZsiYyFgbMX5-43",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-24"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-16",
+          "type": "edge",
+          "parent": "xpbSBGYhS24YkEwWs-wX-24",
+          "target": "xpbSBGYhS24YkEwWs-wX-5"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-3",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-24",
+          "label": "Source Document"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-14",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-15",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "label": "AWS Step Functions"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-34",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-35",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-34"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-36",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-34",
+          "label": "DocumentTranlationWorkflow"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-42",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-43",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-42"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-44",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-42"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-45",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-42",
+          "label": "1. Validate Document"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-46",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-42",
+          "label": "Lambda: validate-document"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-47",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-48",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-47"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-49",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-47"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-50",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-47",
+          "label": "2. Extract Content&nbsp; &nbsp; &nbsp;"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-51",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-47",
+          "label": "Lambda: extract-content&nbsp; &nbsp;&nbsp;"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-52",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-53",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-52"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-54",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-52"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-55",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-52",
+          "label": "3. Translate Content&nbsp;"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-56",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-52",
+          "label": "Lambda: translate-content&nbsp;"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-57",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-58",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-57"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-59",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-57"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-60",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-57",
+          "label": "4. Generate Document"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-61",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-57",
+          "label": "Lambda: generate-document"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-79",
+          "type": "edge",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "source": "xpbSBGYhS24YkEwWs-wX-28",
+          "target": "xpbSBGYhS24YkEwWs-wX-20"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-80",
+          "type": "edge",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "source": "xpbSBGYhS24YkEwWs-wX-10",
+          "target": "xpbSBGYhS24YkEwWs-wX-28"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-90",
+          "type": "node",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-89",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-90"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-83",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-90"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-84",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-90",
+          "label": "Amazon Cloud Watch"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-85",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-90",
+          "label": "( Logs, Metrics, Alerts)"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-91",
+          "type": "edge",
+          "parent": "IpWDqIVt_ZsiYyFgbMX5-41",
+          "source": "xpbSBGYhS24YkEwWs-wX-89",
+          "target": "xpbSBGYhS24YkEwWs-wX-28"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-26",
+          "type": "edge",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93",
+          "source": "IpWDqIVt_ZsiYyFgbMX5-42",
+          "target": "IpWDqIVt_ZsiYyFgbMX5-43"
+        },
+        {
+          "id": "IpWDqIVt_ZsiYyFgbMX5-42",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-73",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-74",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-73"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-75",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-73",
+          "label": "Amazon S3"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-76",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-73",
+          "label": "Staging bucket"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-81",
+          "type": "edge",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93",
+          "source": "xpbSBGYhS24YkEwWs-wX-48",
+          "target": "xpbSBGYhS24YkEwWs-wX-74"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-82",
+          "type": "edge",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93",
+          "source": "xpbSBGYhS24YkEwWs-wX-53",
+          "target": "xpbSBGYhS24YkEwWs-wX-75"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-88",
+          "type": "edge",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93",
+          "source": "xpbSBGYhS24YkEwWs-wX-76",
+          "target": "xpbSBGYhS24YkEwWs-wX-58"
+        },
+        {
+          "id": "xpbSBGYhS24YkEwWs-wX-92",
+          "type": "node",
+          "parent": "xpbSBGYhS24YkEwWs-wX-93",
+          "label": "User"
+        }
+      ]
+    }
+  ]
+}
